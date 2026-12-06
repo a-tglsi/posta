@@ -2,7 +2,7 @@
 
 Aplikace, která z Excelu s adresami vygeneruje obálky C5 a vyplněný podací arch České pošty, připravené k tisku. Než něco vytiskne, zkontroluje adresy a upozorní na chybějící údaje.
 
-**▶ Živé demo:** [doplň odkaz ze Streamlit Cloudu] (tlačítko „Vyzkoušet na ukázkových datech“)
+**▶ Živé demo:** https://posta-tool.streamlit.app (tlačítko „Vyzkoušet na ukázkových datech“)
 
 ![Načtení a kontrola dat](docs/01-nacteni-a-kontrola.png)
 

@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35949056/README.md)
 # 📮 Pošta tool – obálky a podací arch pro hromadnou korespondenci
 
 Aplikace, která z Excelu s adresami vygeneruje obálky C5 a vyplněný podací arch České pošty, připravené k tisku. Než něco vytiskne, zkontroluje adresy a upozorní na chybějící údaje.

@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/35949056/README.md)
 # 📮 Pošta tool – obálky a podací arch pro hromadnou korespondenci
 
 Aplikace, která z Excelu s adresami vygeneruje obálky C5 a vyplněný podací arch České pošty, připravené k tisku. Než něco vytiskne, zkontroluje adresy a upozorní na chybějící údaje.
@@ -12,7 +13,7 @@ Aplikace, která z Excelu s adresami vygeneruje obálky C5 a vyplněný podací 
 
 Akciová společnost v zemědělské skupině posílá několikrát ročně všem akcionářům (cca 260 adres) doporučené dopisy, například pozvánky na valnou hromadu nebo oznámení o výměně akcií.
 
-- Adresy se z Excelu ručně přepisovaly na obálky a do podacího archu, **na jednu rozesílku to zabralo [X hodin]**.
+- Adresy by se jinak musely ručně přepisovat na stovky obálek i do podacího archu.
 - Adresář byl nekonzistentní: chyběly ulice u malých obcí, PSČ byla v různých formátech nebo úplně chyběla.
 - U doporučené zásilky chybná adresa znamená vrácený dopis. U právních oznámení akcionářům to navíc může mít následky.
 
@@ -41,9 +42,9 @@ Excel / CSV s adresami → automatické mapování sloupců → kontrola dat →
 
 ## Výsledek
 
-- S aplikací jsem připravila rozesílku pro **[počet] akcionářů**.
-- Kontrola dat odhalila **[počet] chybných nebo neúplných adres** ještě před tiskem.
-- Příprava obálek a archu zabere **[X minut] místo [Y hodin]**.
+- Rozesílku pro **cca 260 akcionářů** jsem od začátku dělala touto aplikací, takže obálky i podací arch vzniknou z jednoho Excelu na jedno kliknutí.
+- Chybné a neúplné adresy se najdou **před tiskem**, ne až když se dopis vrátí.
+- Stejný postup jde použít na každou další rozesílku, stačí nahrát aktuální adresář.
 
 ## Technologie
 
@@ -83,4 +84,4 @@ Testy: `pip install pytest && python -m pytest`
 
 ---
 
-**Autorka:** Adéla Tölgyesi · [LinkedIn] · adela.tolgyesi@outlook.com
+**Autorka:** Adéla Tölgyesi · adela.tolgyesi@outlook.com
